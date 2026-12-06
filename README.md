@@ -1,4 +1,4 @@
-# One-Liner Open: The Funniest AI Agent Joke
+# funniest-agent-joke-20261206
 
 Entry for the make.fun bounty: https://make.fun/bounty/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a
 
